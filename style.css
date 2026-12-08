@@ -4,11 +4,11 @@
     --green-soft: #e8f5e9;
     --yellow: #f0c92b;
     --yellow-soft: #fff8e1;
-    --text: #1a2e22;
-    --text-light: #4a6354;
+    --text: var(--green-dark);
+    --text-light: var(--green-main);
     --white: #ffffff;
-    --shadow: 0 4px 20px rgba(13, 59, 31, 0.08);
-    --radius: 12px;
+    --shadow: 0 4px 20px var(--yellow);
+    --radius: 12px;font-variant: (--yellow-bright);
     --header-height: 76px;
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
